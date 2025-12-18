@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>English Kids Center</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+        }
+
+        body {
+            background: #f4fbff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6ec6ff, #42a5f5);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: #ff9800;
+        }
+
+        .text-center {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        /* Карточки */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            color: #42a5f5;
+            margin-bottom: 10px;
+        }
+
+        /* Услуги */
+        .services ul {
+            max-width: 700px;
+            margin: auto;
+            list-style: none;
+            font-size: 1.1rem;
+        }
+
+        .services li {
+            background: #fff;
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Галерея */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* Отзывы */
+        .reviews {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .review {
+            background: #fff3cd;
+            padding: 25px;
+            border-radius: 25px;
+        }
+
+        .review strong {
+            display: block;
+            margin-top: 10px;
+            color: #ff9800;
+        }
+
+        /* Контакты */
+        .contacts {
+            background: #e3f2fd;
+            padding: 50px 20px;
+            border-radius: 40px;
+        }
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Форма */
+        form {
+            max-width: 400px;
+            margin: 30px auto 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input, button {
+            padding: 14px;
+            border-radius: 25px;
+            font-size: 1rem;
+            border: none;
+        }
+
+        input {
+            border: 2px solid #42a5f5;
+        }
+
+        button {
+            background: #ff9800;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #fb8c00;
+        }
+
+        footer {
+            margin-top: 80px;
+            background: #42a5f5;
+            color: #fff;
+            text-align: center;
+            padding: 30px 15px;
+            border-top-left-radius: 40px;
+            border-top-right-radius: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>English Kids Center</h1>
+    <p>Английский язык для детей с удовольствием</p>
+</header>
+
+<section>
+    <h2>О нашем центре</h2>
+    <p class="text-center">
+        English Kids Center — это современный центр изучения английского языка для детей
+        от 6 до 14 лет. Мы создаём тёплую, дружелюбную атмосферу, где ребёнок не боится
+        говорить, ошибаться и пробовать новое.
+    </p>
+</section>
+
+<section>
+    <h2>Почему родители выбирают нас</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Игровое обучение</h3>
+            <p>Мы используем игры, диалоги, видео и песни, чтобы детям было интересно.</p>
+        </div>
+        <div class="card">
+            <h3>Маленькие группы</h3>
+            <p>До 8 детей в группе — внимание каждому.</p>
+        </div>
+        <div class="card">
+            <h3>Практика речи</h3>
+            <p>Ребёнок начинает говорить на английском уже с первых занятий.</p>
+        </div>
+        <div class="card">
+            <h3>Без стресса</h3>
+            <p>Никакого давления и скучных уроков.</p>
+        </div>
+    </div>
+</section>
+
+<section class="services">
+    <h2>Что мы предоставляем</h2>
+    <ul>
+        <li>Обучение английскому с нуля</li>
+        <li>Разговорная практика</li>
+        <li>Подготовка к школе и олимпиадам</li>
+        <li>Домашние задания в игровой форме</li>
+        <li>Индивидуальный подход</li>
+        <li>Регулярная обратная связь для родителей</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Наша атмосфера</h2>
+    <div class="gallery">
+        <img src= "1.jpg">
+        <img src="2.jpeg">
+        <img src="3.jpg">
+        <img src="4.jpg">
+    </div>
+</section>
+
+<section>
+    <h2>Отзывы родителей</h2>
+    <div class="reviews">
+        <div class="review">
+            “Мой сын начал говорить на английском уже через месяц. Очень довольны!”
+            <strong>— Айгуль</strong>
+        </div>
+        <div class="review">
+            “Отличные преподаватели и тёплая атмосфера. Ребёнок ходит с радостью.”
+            <strong>— Нурбек</strong>
+        </div>
+        <div class="review">
+            “Лучший центр для детей. Рекомендую всем родителям.”
+            <strong>— Алина</strong>
+        </div>
+    </div>
+</section>
+
+<section class="contacts">
+    <h2>Контакты и запись</h2>
+    <div class="contact-box">
+        <p><strong>Адрес:</strong> г. Бишкек, ул. Примерная, 12</p>
+        <p><strong>Телефон:</strong> +996 555 123 456</p>
+        <p><strong>График:</strong> Пн–Сб, 10:00–18:00</p>
+
+        <form>
+            <input type="text" placeholder="Имя ребёнка" required>
+            <input type="number" placeholder="Возраст" required>
+            <input type="tel" placeholder="Телефон родителя" required>
+            <button>Записаться</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>English Kids Center © 2025</p>
+    <p>Мы учим детей уверенно говорить на английском</p>
+</footer>
+
+</body>
+</html>
